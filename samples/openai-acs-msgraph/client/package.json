@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@angular/build": "^20.2.2",
-    "@angular/cli": "^20.2.2",
+    "@angular/cli": "^20.3.32",
     "@angular/compiler-cli": "^20.2.4",
     "@microsoft/microsoft-graph-types": "^2.40.0",
     "typescript": "~5.9.2"
